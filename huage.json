@@ -16,7 +16,55 @@
 {"key": "央视影视","name": "🥇央视🔹栏目","type": 3,"api": "https://gh-proxy.org/https://github.com/huage2026/hage/raw/refs/heads/main/py/央视影视.py","searchable": 1,"changeable": 1,"quickSearch": 1,"filterable": 1,"playerType": 2},
 {"key": "热播影视","name": "☀热播🔹影視","type": 3,"api": "csp_AppRJ","searchable": 1,"quickSearch": 1,"filterable": 0,"ext": {"url": "http://v.rbotv.cn"}},
 
-    
+ {"key": "剧圈99", "name": "⭕剧圈丨蓝秒","type": 3,"api": "csp_App99","ext": {"host": "http://124.221.3.182:19987/app/bn","appkey": "d1f0c269eab74d93821fffc9befdbbba", "versionName": "1.2.0","name": "剧圈圈","package": "com.qingtangxiaozhuan.xyz", "buildNumber": "2002","buildSignature": "054FA8DDA4319C6B6A9B954CA5777541C993F00B1B0BD4394F7EDE48184C4594"}},
+{ "name": "💕热播｜秒单","key": "Rbys","type": 3,"api": "csp_RbysAmns",  "jar": "https://gh-proxy.org/https://github.com/huage2026/hage/raw/refs/heads/main/jar/hg.jar","searchable": 1,"quickSearch": 1,"changeable": 1,"ext": "Rbys"},
+{"key": "热播影视","name": "💮热播丨蓝秒","type": 3,"api": "csp_AppRJ","searchable": 1,"quickSearch": 1,"filterable": 0,"ext": {"url": "http://v.rbotv.cn"}},
+{"key":"csp_Jianpian", "name":"📺荐片丨vip线","type":3, "api":"csp_Jianpian","jar":"https://gh-proxy.org/https://github.com/huage2026/hage/raw/refs/heads/main/js/jp.png", "searchable":1,"changeable":1,"ext":{ "filters":"https://gh-proxy.org/https://github.com/huage2026/hage/raw/refs/heads/main/js/jianpian.json","sites":"https://api.ztcgi.com"}},
+{"key": "cat_荐片app","name": "📺荐片丨蓝秒", "type": 3,"api": "https://gh-proxy.org/https://github.com/huage2026/hage/raw/refs/heads/main/js/cat_荐片app.js","ext": {"host": "https://api.ztcgi.com","catesSet": "电影&电视剧&综艺&动漫&纪录片","tabsSet": "极速蓝光"}},
+{"key": "Cat_荐片","name": "💥鉴片丨极速","type": 3,"api": "https://gh-proxy.org/https://github.com/huage2026/hage/raw/refs/heads/main/js/jianpian_open.js","searchable": 1,"quickSearch": 0,"filterable": 1,"类型": "影视"},
+{"key": "半日99","name": "🥰胖妞丨蓝秒", "type": 3,"api": "csp_App99","ext": {"host": "http://103.217.190.91:19987/app/bn","appkey": "24d625a8a29b4700a1a294c6f3b29e2c", "versionName": "3.5.8","name": "半日闲","package": "com.yf.lelian","buildNumber": "2001", "buildSignature": "A40DA80A59D170CAA950CF15C18C454D47A39B26989D8B640ECD745BA71BF5DC"}},
+
+{"key": "猴影视","name": "🐵猴哥丨蓝秒","type": 3,"api": "csp_App3Q","ext": {"host": "https://45.150.167.18:8000","finger": "SF-A962FEC75DA28D7514F2A16580334272A78AC0A8429F10C94F47C1BAFC876E3F","updateId": "43c1ef69-3748-aaeb-317f-c621c77653ee", "deviceBrand": "vivo","deviceModel": "V2309A",  "pkg": "com.damahou.tv", "sk": "SK-woniu-thanks", "ver": "1"}},
+
+ {"key": "南瓜JS","name": "🍄南瓜丨秒播","type": 3,"api": "https://gh-proxy.org/https://github.com/huage2026/hage/raw/refs/heads/main/js/南瓜影视.js","searchable": 1,"changeable": 1,"quickSearch": 1,"filterable": 1,"playerType": 2},
+{ "key": "天堂","name": "🏵️天堂｜蓝秒","type": 3,"api": "csp_AppDrama","searchable": 1,"quickSearch": 1,"filterable": 1, "ext": { "appName": "电影天堂","publicKey": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCduNEnfxGaLuQRk5ABzXHhPV43zi00sCHjLo8BYc+Wi6xXm2b4v0i28Sq4WlNCKhseft9fz8kO/qLr6/022o1RcuOU7e4GFL3U9WnNODwRBYSYWd+K8nqpI/tAUDmZEBGRWqjrc7x6aMl3A+xpnWkLbPCLsuhbuuUE3tv09oeOpwIDAQAB", "dataKey": "D2KREWRIBVNAUJJYEDL4VFHOY2Q0PQ==", "dataIv": "OC1A06E197EF10CF3F6058CA7A803B5E", "pkg": "com.dytiantang.one", "host": "", "site": "https://dyttandroid04-1372779881.cos.ap-shanghai.myqcloud.com/app_dyttandroid.txt", "version": "3.0.0.7","decrypt": "0" }},
+{ "key": "好好看", "name": "💕好看ᶜᵃᵗ｜APP", "type": 3,"api": "https://gh-proxy.org/https://github.com/huage2026/hage/raw/refs/heads/main/js/pack.js",
+            "ext": {
+                "appid": "hkan",
+                "channelid": "c300000",
+                "versionName": "3.3.9",
+                "host": "https://vcache.shkjbd.com",
+                "package": "com.hkanC300000V250930.T120445",
+                "sort": "dujia1,dujia",
+                "lineCount": 1}},
+
+{"key": "大马猴","name": "💕马猴ᶜᵃᵗ｜秒多","type": 3,"api": "https://gh-proxy.org/https://github.com/huage2026/hage/raw/refs/heads/main/js/ysapp.js","ext": {"host": "https://45.150.167.18:8000","finger": "SF-A962FEC75DA28D7514F2A16580334272A78AC0A8429F10C94F47C1BAFC876E3F","updateId": "43c1ef69-3748-aaeb-317f-c621c77653ee","deviceBrand": "vivo","deviceModel": "V2309A","pkg": "com.damahou.tv","sk": "SK-woniu-thanks", "ver": "1", "filterDef": {"电影": {"地区": "大陆,中国","类型": "喜剧"},"动漫": {"地区": "大陆,中国"}}}},
+
+//12月2日更新
+
+{ "name": "💕秋天｜秒单","key": "NewGrV2","type": 3,"api": "csp_NewGrV2Amns",  "jar": "https://gh-proxy.org/https://github.com/huage2026/hage/raw/refs/heads/main/jar/hg.jar","searchable": 1,"quickSearch": 1,"changeable": 1,"ext": "NewGrV2"},
+{ "name": "🏝师兄｜秒双","key": "AppV7Dsx","type": 3,"api": "csp_AppV7Amns",  "jar": "https://gh-proxy.org/https://github.com/huage2026/hage/raw/refs/heads/main/jar/hg.jar","searchable": 1,"quickSearch": 1,"changeable": 1,"ext": "AppV7Dsx"},
+{ "name": "🐦厂长｜秒单","key": "Czzy","type": 3,"api": "csp_CzzyAmns",  "jar": "https://gh-proxy.org/https://github.com/huage2026/hage/raw/refs/heads/main/jar/hg.jar","searchable": 1,"quickSearch": 1,"changeable": 1,"ext": "Czzy"},
+{ "name": "👠农民｜秒单","key": "农民影视","type": 3,"api": "csp_Wwys",  "searchable": 1,"quickSearch": 1,"changeable": 1,"ext": "https://vip.wwgz.cn:5200"},
+{ "name": "💮小猪｜秒多","key": "AppV7Fz","type": 3,"api": "csp_AppV7Amns",   "jar": "https://gh-proxy.org/https://github.com/huage2026/hage/raw/refs/heads/main/jar/hg.jar","searchable": 1,"quickSearch": 1,"changeable": 1,"ext": "AppV7Fz"},
+{"key": "柠檬", "name": "💮柠檬｜秒单","type": 3,"api": "csp_Nmvod","playerType": 2,
+      "jar": "https://ncstatic.clewm.net/rsrc/2025/0915/15/e210975c2c794cbc8bb1839b54ac213e.png;md5;939FFBC2941A28CA533F2653FA4B449E",
+      "ext": "7lj763gg402i7942503g839jg74h8h88highi40799jh6i6k454419l0l5184k0g549h0kg2i01i838i2h42g891lgg1"},
+{"key": "瓜子影视","name": "💮瓜子｜备用","type": 3,"api": "csp_Gz360"},
+{ "name": "🌸呱子｜秒单","key": "Guazi","type": 3,"api": "csp_GuaziAmns", "jar": "https://gh-proxy.org/https://github.com/huage2026/hage/raw/refs/heads/main/jar/hg.jar",  "searchable": 1,"quickSearch": 1,"changeable": 1,"ext": "Guazi"},
+{ "name": "🌸金牌｜秒单","key": "JinPai","type": 3,"api": "csp_JinPaiAmns",   "jar": "https://gh-proxy.org/https://github.com/huage2026/hage/raw/refs/heads/main/jar/hg.jar","searchable": 1,"quickSearch": 1,"changeable": 1,"ext": ""},
+{ "name": "🌸金牌｜备单","key": "金牌影视","type": 3,"api": "csp_Jpys",  "searchable": 1,"quickSearch": 1,"changeable": 1,"ext": "https://m.610pkea.com,https://y2s52n7.com,https://m.hkybqufgh.com,https://m.sizhengxt.com,https://m.9zhoukj.com,https://m.sizhengxt.com,https://m.jiabaide.cn"},
+
+
+{ "name": "🏝小柚｜秒多","key": "AppV7Xyz","type": 3,"api": "csp_AppV7Amns",  "jar": "https://gh-proxy.org/https://github.com/huage2026/hage/raw/refs/heads/main/jar/hg.jar","searchable": 1,"quickSearch": 1,"changeable": 1,"ext": "AppV7Xyz"},
+{ "name": "🏝牛马｜秒多","key": "AppV7Xnm","type": 3,"api": "csp_AppV7Amns",  "jar": "https://gh-proxy.org/https://github.com/huage2026/hage/raw/refs/heads/main/jar/hg.jar","searchable": 1,"quickSearch": 1,"changeable": 1,"ext": "AppV7Xnm"},
+{ "name": "🏝华人｜秒多","key": "AppV7Xhr","type": 3,"api": "csp_AppV7Amns",  "jar": "https://gh-proxy.org/https://github.com/huage2026/hage/raw/refs/heads/main/jar/hg.jar","searchable": 1,"quickSearch": 1,"changeable": 1,"ext": "AppV7Xhr"},
+{ "name": "🍓自建｜秒多","key": "AppV7Mtq","type": 3,"api": "csp_AppV7Amns",  "jar": "https://gh-proxy.org/https://github.com/huage2026/hage/raw/refs/heads/main/jar/hg.jar","searchable": 1,"quickSearch": 1,"changeable": 1,"ext": "AppV7Mtq"},
+
+{ "name": "🍓糯米｜秒双","key": "糯米","type": 3,"api": "csp_NmyswvGuard",  "jar": "https://gh-proxy.org/https://github.com/huage2026/hage/raw/refs/heads/main/jar/spider.jar","searchable": 1,"quickSearch": 1,"changeable": 1,"ext": ""},
+{ "name": "🍓奶酪｜秒双","key": "奶酪","type": 3,"api": "csp_T4Guard",  "jar": "https://gh-proxy.org/https://github.com/huage2026/hage/raw/refs/heads/main/jar/spider.jar","searchable": 1,"quickSearch": 1,"changeable": 1,
+ "ext": "rfOIzPkSUkANv6AT2prC8en3+TzKx9TnlT8vaY37HhtYfAQe6C5xqrVuJPhQwYV6r3eRdMBGm3Qm6Th+BushR86B6KqJGXDsHazHw7alBG/7zUxkN1tK/NypRxnpBNoeUtpw4jcCGhytI75yO4g4zG6SOPA0RSwhksM0IF2friAkrHCWoW3v+0mdw6sjz4t4XB1Df7yL/R5cfaA/5LQYq3I8OkvMrJMU9Q1P7JXwx7NSF2zTyH/ANVmZ4u5m567DW1KVG7OuQjXPjZiOXTYk0+wjpfBRTf19yIq6q/C76k2Fs80joAMPw0ueDR+QHxtuDcTom2rmHkI1Fonkzi6BotbpUcbSi4PiIgmfdbvVwhG6Z+i4nvt+IYa48l5aLA7PLgDiERpuOs31aHaXlgFswT87XyTb8QaF4CuzKWJuXptwNTjvXAS9KHdxH49Ay+hfBAB2bCvUf4CMoldF2wZUv0mI2qY966erFpOFg+FOc7t88EUH8j8ACXQtHJiKC9RQ+SaLIF0="},
+{ "name": "🍓荐片｜秒多","key": "荐片","type": 3,"api": "csp_JPJGuard",  "jar": "https://gh-proxy.org/https://github.com/huage2026/hage/raw/refs/heads/main/jar/spider.jar","searchable": 1,"quickSearch": 1,"changeable": 1,"ext": ""},   
 
 //采集资源🔥
 {"key":"鸭鸭CJ","name":"🌿鸭鸭┃CJ","type":1,"api":"https://yayazy2.com/api.php/provide/vod/","searchable":1,"quickSearch":1,"playurl":"https://jx.yayazy.cc/m3u8/?url=","categories":["动作片","喜剧片","爱情片","伦理片","韩国伦理","西方伦理","日本伦理","港台三级","科幻片","恐怖片","剧情片","战争片","国产剧","欧美剧","韩剧","日剧","港剧","台剧","泰剧","记录片","海外剧","大陆综艺","日韩综艺","港台综艺","欧美综艺","国产动漫","日韩动漫","欧美动漫","动画片","港台动漫","欧美动漫","4K电影","有声动漫","演唱会","两性课堂","爽文短剧","写真热舞","擦边短剧","古装仙侠","年代穿越","脑洞悬疑","现代都市"]},
@@ -181,6 +229,54 @@
   {"name": "华哥直播1","type": 0,"url": "./rbzb.txt"
     },
   {"name": "华哥直播","type": 0,"url": "./lib/huage.txt"
+    },
+{"name": "华哥线上01","type": 0,"url": "https://gh-proxy.com/https://github.com/JE668/iptv-api/raw/refs/heads/master/output/result.txt"
+    },
+ {"name": "华哥线上02","type": 0,"url": "https://gh-proxy.org/https://raw.githubusercontent.com/vinkerq/iptv-api/refs/heads/master/iptv.txt"
+    },
+ {"name": "华哥线上03","type": 0,"url": "http://iptv.ruyitv.cc/m3u/tv.txt"
+    },
+ {"name": "华哥线上04","type": 0,"url": "http://www.52top.com.cn:678/downloads/migu.txt"
+    },
+ {"name": "华哥线上05","type": 0,"url": "https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/live.txt"
+    },
+ {"name": "华哥线上06","type": 0,"url": "https://gh-proxy.com/https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv6/result.m3u"
+    },
+ {"name": "华哥线上07","type": 0,"url": "https://gh-proxy.org/https://raw.githubusercontent.com/fleung49/star/refs/heads/main/mit"
+    },
+ {"name": "华哥线上08","type": 0,"url": "https://gh-proxy.org/https://github.com/807080747/zv/raw/refs/heads/main/suale.txt"
+    },
+ {"name": "华哥线上09","type": 0,"url": "https://codeberg.org/zmkj/huajian/raw/branch/main/huage.txt"
+    },
+ {"name": "华哥线上10","type": 0,"url": "https://codeberg.org/zmkj/huajian/raw/branch/main/2.txt"
+    },
+ {"name": "华哥线上11","type": 0,"url": "https://codeberg.org/zmkj/huajian/raw/branch/main/zm.txt"
+    },
+
+ {"name": "华哥线上12","type": 0,"url": "https://gh-proxy.org/https://github.com/vinkerq/iptv-api/raw/refs/heads/master/iptv.txt"
+},
+ {"name": "华哥线上13","type": 0,"url": "https://ghfast.top/raw.githubusercontent.com/807080747/iptv-txt-conve/main/live.txt"
+},
+ {"name": "华哥线上14","type": 0,"url": "https://xpb.mhfs.eu.org/HZ.txt"
+    },
+
+{"name": "华哥线上001","type": 0,"url": "https://raw.giteeusercontent.com/sunyufu/mytv/raw/master/xp_result"
+    }, 
+{"name": "华哥线上002","type": 0,"url": "https://raw.giteeusercontent.com/huajianl/huajianli/raw/master/huage.txt"
+    }, 
+{"name": "华哥线上003","type": 0,"url": "https://raw.giteeusercontent.com/huajianl/huajianli/raw/master/huage1.txt"
+    }, 
+ {"name": "华哥线上004","type": 0,"url": "https://raw.giteeusercontent.com/huajianl/huajianli/raw/master/zm.txt"
+    }, 
+ {"name": "华哥线上005","type": 0,"url": "https://raw.giteeusercontent.com/kent110/tv/raw/master/上海电信.txt"
+    }, 
+ {"name": "华哥线上006","type": 0,"url": "https://raw.giteeusercontent.com/wwen1333/tv-list-daily/raw/master/playlist.m3u"
+    }, 
+ {"name": "华哥线上007","type": 0,"url": "https://raw.giteeusercontent.com/cocodiy/tv/raw/master/TVC.txt"
+    }, 
+{"name": "华哥线上009","type": 0,"url": "https://raw.giteeusercontent.com/Chison-RTM/tv/raw/master/playlist.m3u"
+    }, 
+{"name": "华哥线上008","type": 0,"url": "https://raw.giteeusercontent.com/sunyufu/mytv/raw/master/TV007"
     }
          ],
 
